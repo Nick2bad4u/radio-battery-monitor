@@ -10,7 +10,7 @@ boolean-py==5.0
     # via license-expression
 cachecontrol==0.14.4
     # via pip-audit
-certifi==2026.7.22
+certifi==2026.10.18
     # via requests
 charset-normalizer==3.5.1
     # via requests
@@ -24,7 +24,7 @@ defusedxml==0.7.1
     # via py-serializable
 fastjsonschema==2.22.2
     # via validate-pyproject
-filelock==3.32.4
+filelock==4.3.0
     # via cachecontrol
 idna==3.19
     # via requests
@@ -41,7 +41,7 @@ markdown-it-py==4.2.0
     # via rich
 mdurl==0.1.2
     # via markdown-it-py
-msgpack==1.2.2
+msgpack==1.2.3
     # via cachecontrol
 mypy==2.3.1
 mypy-extensions==1.1.0
@@ -99,7 +99,7 @@ requests==2.34.2
 rich==15.0.0
     # via pip-audit
 ruff==0.16.5
-setuptools==84.0.0
+setuptools==84.1.0
     # via pyinstaller
 sortedcontainers==2.4.0
     # via cyclonedx-python-lib
